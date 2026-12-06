@@ -10,7 +10,7 @@
 
 版权持有人：**光圈棱镜 AperturePrism 团队及其贡献者**  
 官网：<https://www.aprism.top> · 邮箱：<hello@aprism.top>  
-代码托管：<https://gitea.binbim.top/AperturePrism> · <https://github.com/AperturePrism> · <https://cnb.cool/Apertureprism>
+代码托管：<https://github.com/AperturePrism/aperture-prism-license>（当前仅此一处，Gitea / CNB 尚未同步）
 
 ---
 
