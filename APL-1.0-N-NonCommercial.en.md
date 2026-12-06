@@ -1,10 +1,10 @@
 # AperturePrism License — Non-Commercial Edition
 
-**光圈棱镜许可证（非商业版）**
-Version 1.0 · Codename `APL-1.0-N`
+**光圈棱镜许可证（非商业版）**  
+Version 1.0 · Codename `APL-1.0-N`  
 SPDX identifier: `LicenseRef-AperturePrism-1.0-N`
 
-Copyright (c) 2025-2026 the AperturePrism team and its contributors
+Copyright (c) 2025-2026 the AperturePrism team and its contributors  
 <https://www.aprism.top> · <hello@aprism.top>
 
 > **Language notice.** This English text is a courtesy translation of the Chinese original for reference only. In case of any discrepancy or conflict in meaning, **the Chinese text prevails** (see Article 8.3).
@@ -82,7 +82,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) use the Official Marks as the name, icon, or mark of Your project, work, account, or service;  
  (b) cause others reasonably to believe that Your version is an official version or is officially endorsed;  
  (c) register trademarks, domain names, or accounts identical or confusingly similar to the Official Marks.  
- Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).
+ Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).  
 
 3.4 **Attribution for network services.** If You build a publicly accessible demonstration from the Work (such as a public demo or online evaluation environment), You must display prominently on that page: "This project is based on a project by AperturePrism (光圈棱镜): <https://www.aprism.top>", together with a link to this License; the demonstration may not carry any fee, donation link, or advertising.
 

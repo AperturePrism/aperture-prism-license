@@ -1,10 +1,10 @@
 # AperturePrism License — Weak Copyleft Edition
 
-**光圈棱镜许可证（弱著佐权版）**
-Version 1.0 · Codename `APL-1.0-W`
+**光圈棱镜许可证（弱著佐权版）**  
+Version 1.0 · Codename `APL-1.0-W`  
 SPDX identifier: `LicenseRef-AperturePrism-1.0-W`
 
-Copyright (c) 2025-2026 the AperturePrism team and its contributors
+Copyright (c) 2025-2026 the AperturePrism team and its contributors  
 <https://www.aprism.top> · <hello@aprism.top>
 
 > **Language notice.** This English text is a courtesy translation of the Chinese original for reference only. In case of any discrepancy or conflict in meaning, **the Chinese text prevails** (see Article 8.3).
@@ -78,7 +78,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) use the Official Marks as the name, icon, app-store title, domain name, or social media handle of Your product or service;  
  (b) cause others reasonably to believe that Your version is an official version or is officially endorsed;  
  (c) register trademarks, domain names, or accounts identical or confusingly similar to the Official Marks.  
- Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).
+ Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).  
 
 3.4 **Attribution for network services.** If You use the Work or a Derivative Work to provide a publicly accessible network service (website, API, SaaS, bot, etc.), You must display, clearly and visibly, on the service's home page, footer, or "About"/"Credits" page: "This project is based on a project by AperturePrism (光圈棱镜): <https://www.aprism.top>", together with a link to this License.
 
@@ -86,7 +86,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) make their complete source code available under **the same version of this License** (or a later version issued by the Copyright Holder);  
  (b) provide recipients with the full text of this License, and impose no additional restrictions on recipients' exercise of the rights granted by it;  
  (c) not sublicense Modified Files, on their own, under a proprietary or more restrictive license.  
- Delivering in source form satisfies (a); when delivering in binary form, You must also make the corresponding source code available by reasonable means (the same download page, accompanying media, or a publicly available repository committed to in writing), and that source code must correspond exactly to the binary delivered.
+ Delivering in source form satisfies (a); when delivering in binary form, You must also make the corresponding source code available by reasonable means (the same download page, accompanying media, or a publicly available repository committed to in writing), and that source code must correspond exactly to the binary delivered.  
 
 3.6 **No diminution of recipient rights.** Whichever license a Larger Work as a whole uses, recipients' rights under this License in the Modified Files it contains may not be diminished or made conditional.
 

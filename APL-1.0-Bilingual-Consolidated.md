@@ -80,11 +80,11 @@
 
 ## 其一 · APL-1.0-P 宽松版
 
-**AperturePrism License — Permissive Edition**
-版本 1.0 · 代号 `APL-1.0-P`
+**AperturePrism License — Permissive Edition**  
+版本 1.0 · 代号 `APL-1.0-P`  
 SPDX 标识：`LicenseRef-AperturePrism-1.0-P`
 
-版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者
+版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者  
 <https://www.aprism.top> · <hello@aprism.top>
 
 ---
@@ -152,10 +152,10 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-P`
  (a) 将官方标识用作您产品或服务的名称、图标、应用商店标题、域名或社交媒体账号；  
  (b) 使他人合理误认为您的版本是官方版本或获得官方认可；  
  (c) 注册与官方标识相同或近似的商标、域名、账号。  
- 经版权持有人书面许可（<hello@aprism.top>）的除外。
+ 经版权持有人书面许可（<hello@aprism.top>）的除外。  
 
 3.4 **网络服务标注来源。** 若您以本作品或其衍生作品对外提供可公开访问的网络服务（网站、API、SaaS、机器人等），须在该服务的首页、页脚或「关于/致谢」页面，以清晰可见的方式标注：
- 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。
+ 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。  
 
 3.5 **随附许可证。** 分发时须向接收者提供本许可证全文，并使其知悉本许可证条款。衍生作品可以整体采用其他许可证（包括更严格的商业许可证），但该整体许可证不得适用于本作品未修改的部分，亦不得削减接收者对未修改部分依本许可证已取得的权利，且衍生作品须继续满足第 3.1–3.4 条。
 
@@ -217,11 +217,11 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-P`
 
 ## 其二 · APL-1.0-W 弱著佐权版
 
-**AperturePrism License — Weak Copyleft Edition**
-版本 1.0 · 代号 `APL-1.0-W`
+**AperturePrism License — Weak Copyleft Edition**  
+版本 1.0 · 代号 `APL-1.0-W`  
 SPDX 标识：`LicenseRef-AperturePrism-1.0-W`
 
-版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者
+版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者  
 <https://www.aprism.top> · <hello@aprism.top>
 
 ---
@@ -293,16 +293,16 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-W`
  (a) 将官方标识用作您产品或服务的名称、图标、应用商店标题、域名或社交媒体账号；  
  (b) 使他人合理误认为您的版本是官方版本或获得官方认可；  
  (c) 注册与官方标识相同或近似的商标、域名、账号。  
- 经版权持有人书面许可（<hello@aprism.top>）的除外。
+ 经版权持有人书面许可（<hello@aprism.top>）的除外。  
 
 3.4 **网络服务标注来源。** 若您以本作品或其衍生作品对外提供可公开访问的网络服务（网站、API、SaaS、机器人等），须在该服务的首页、页脚或「关于/致谢」页面，以清晰可见的方式标注：
- 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。
+ 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。  
 
 3.5 **修改文件的著佐权义务。** 分发「修改文件」时，您必须：  
  (a) 以**本许可证同一版本**（或版权持有人日后发布的后续版本）提供其完整源代码；  
  (b) 向接收者提供本许可证全文，并不得对接收者行使本许可证权利附加任何额外限制；  
  (c) 不得将「修改文件」单独以专有许可证或更严格许可证再许可。  
- 源代码形式交付即视为满足 (a)；以二进制形式交付时，须同时以合理方式（同一下载页、随附介质或书面承诺的公开仓库）提供对应源代码，且该源代码须与所交付二进制完全对应。
+ 源代码形式交付即视为满足 (a)；以二进制形式交付时，须同时以合理方式（同一下载页、随附介质或书面承诺的公开仓库）提供对应源代码，且该源代码须与所交付二进制完全对应。  
 
 3.6 **不得削减接收者权利。** 无论「较大作品」整体采用何种许可证，接收者对其中「修改文件」依本许可证取得的权利不得被削减或附加条件。
 
@@ -364,11 +364,11 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-W`
 
 ## 其三 · APL-1.0-S 源码可见版
 
-**AperturePrism License — Source-Available Edition**
-版本 1.0 · 代号 `APL-1.0-S`
+**AperturePrism License — Source-Available Edition**  
+版本 1.0 · 代号 `APL-1.0-S`  
 SPDX 标识：`LicenseRef-AperturePrism-1.0-S`
 
-版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者
+版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者  
 <https://www.aprism.top> · <hello@aprism.top>
 
 ---
@@ -444,10 +444,10 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-S`
  (a) 将官方标识用作您产品或服务的名称、图标、应用商店标题、域名或社交媒体账号；  
  (b) 使他人合理误认为您的版本是官方版本或获得官方认可；  
  (c) 注册与官方标识相同或近似的商标、域名、账号。  
- 经版权持有人书面许可（<hello@aprism.top>）的除外。
+ 经版权持有人书面许可（<hello@aprism.top>）的除外。  
 
 3.4 **网络服务标注来源。** 若您以本作品或其衍生作品对外提供可公开访问的网络服务（网站、API、SaaS、机器人等），无论是否收费，均须在该服务的首页、页脚或「关于/致谢」页面，以清晰可见的方式标注：
- 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。
+ 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。  
 
 3.5 **随附许可证。** 分发时须向接收者提供本许可证全文，并使其知悉本许可证条款。衍生作品不得改用其他许可证，亦不得对本许可证施加额外限制。**以二进制形式分发时，须同时以合理方式提供与之对应的完整源代码**（同一下载页、随附介质或公开可访问的仓库）。
 
@@ -513,11 +513,11 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-S`
 
 ## 其四 · APL-1.0-N 非商业版
 
-**AperturePrism License — Non-Commercial Edition**
-版本 1.0 · 代号 `APL-1.0-N`
+**AperturePrism License — Non-Commercial Edition**  
+版本 1.0 · 代号 `APL-1.0-N`  
 SPDX 标识：`LicenseRef-AperturePrism-1.0-N`
 
-版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者
+版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者  
 <https://www.aprism.top> · <hello@aprism.top>
 
 ---
@@ -593,7 +593,7 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-N`
  (a) 将官方标识用作您的项目、作品、账号或服务的名称、图标、标识；  
  (b) 使他人合理误认为您的版本是官方版本或获得官方认可；  
  (c) 注册与官方标识相同或近似的商标、域名、账号。  
- 经版权持有人书面许可（<hello@aprism.top>）的除外。
+ 经版权持有人书面许可（<hello@aprism.top>）的除外。  
 
 3.4 **网络服务标注来源。** 若您以本作品搭建服务于公众的网络演示（如公开 Demo、在线评测环境），须在该页面显著标注「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接；该演示不得附带任何收费、捐赠入口或广告。
 
@@ -667,11 +667,11 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-N`
 
 ## Part One · APL-1.0-P Permissive Edition
 
-**光圈棱镜许可证（宽松版）**
-Version 1.0 · Codename `APL-1.0-P`
+**光圈棱镜许可证（宽松版）**  
+Version 1.0 · Codename `APL-1.0-P`  
 SPDX identifier: `LicenseRef-AperturePrism-1.0-P`
 
-Copyright (c) 2025-2026 the AperturePrism team and its contributors
+Copyright (c) 2025-2026 the AperturePrism team and its contributors  
 <https://www.aprism.top> · <hello@aprism.top>
 
 > **Language notice.** This English text is a courtesy translation of the Chinese original for reference only. In case of any discrepancy or conflict in meaning, **the Chinese text prevails** (see Article 8.3).
@@ -741,7 +741,7 @@ The following conditions **must all** be satisfied in order to exercise the righ
  (a) use the Official Marks as the name, icon, app-store title, domain name, or social media handle of Your product or service;  
  (b) cause others reasonably to believe that Your version is an official version or is officially endorsed;  
  (c) register trademarks, domain names, or accounts identical or confusingly similar to the Official Marks.  
- Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).
+ Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).  
 
 3.4 **Attribution for network services.** If You use the Work or a Derivative Work to provide a publicly accessible network service (website, API, SaaS, bot, etc.), You must display, clearly and visibly, on the service's home page, footer, or "About"/"Credits" page: "This project is based on a project by AperturePrism (光圈棱镜): <https://www.aprism.top>", together with a link to this License.
 
@@ -804,11 +804,11 @@ For commercial partnerships, waivers of specific terms, or brand licensing, cont
 
 ## Part Two · APL-1.0-W Weak Copyleft Edition
 
-**光圈棱镜许可证（弱著佐权版）**
-Version 1.0 · Codename `APL-1.0-W`
+**光圈棱镜许可证（弱著佐权版）**  
+Version 1.0 · Codename `APL-1.0-W`  
 SPDX identifier: `LicenseRef-AperturePrism-1.0-W`
 
-Copyright (c) 2025-2026 the AperturePrism team and its contributors
+Copyright (c) 2025-2026 the AperturePrism team and its contributors  
 <https://www.aprism.top> · <hello@aprism.top>
 
 > **Language notice.** This English text is a courtesy translation of the Chinese original for reference only. In case of any discrepancy or conflict in meaning, **the Chinese text prevails** (see Article 8.3).
@@ -882,7 +882,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) use the Official Marks as the name, icon, app-store title, domain name, or social media handle of Your product or service;  
  (b) cause others reasonably to believe that Your version is an official version or is officially endorsed;  
  (c) register trademarks, domain names, or accounts identical or confusingly similar to the Official Marks.  
- Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).
+ Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).  
 
 3.4 **Attribution for network services.** If You use the Work or a Derivative Work to provide a publicly accessible network service (website, API, SaaS, bot, etc.), You must display, clearly and visibly, on the service's home page, footer, or "About"/"Credits" page: "This project is based on a project by AperturePrism (光圈棱镜): <https://www.aprism.top>", together with a link to this License.
 
@@ -890,7 +890,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) make their complete source code available under **the same version of this License** (or a later version issued by the Copyright Holder);  
  (b) provide recipients with the full text of this License, and impose no additional restrictions on recipients' exercise of the rights granted by it;  
  (c) not sublicense Modified Files, on their own, under a proprietary or more restrictive license.  
- Delivering in source form satisfies (a); when delivering in binary form, You must also make the corresponding source code available by reasonable means (the same download page, accompanying media, or a publicly available repository committed to in writing), and that source code must correspond exactly to the binary delivered.
+ Delivering in source form satisfies (a); when delivering in binary form, You must also make the corresponding source code available by reasonable means (the same download page, accompanying media, or a publicly available repository committed to in writing), and that source code must correspond exactly to the binary delivered.  
 
 3.6 **No diminution of recipient rights.** Whichever license a Larger Work as a whole uses, recipients' rights under this License in the Modified Files it contains may not be diminished or made conditional.
 
@@ -951,11 +951,11 @@ For commercial partnerships, waivers of specific terms, or brand licensing, cont
 
 ## Part Three · APL-1.0-S Source-Available Edition
 
-**光圈棱镜许可证（源码可见版）**
-Version 1.0 · Codename `APL-1.0-S`
+**光圈棱镜许可证（源码可见版）**  
+Version 1.0 · Codename `APL-1.0-S`  
 SPDX identifier: `LicenseRef-AperturePrism-1.0-S`
 
-Copyright (c) 2025-2026 the AperturePrism team and its contributors
+Copyright (c) 2025-2026 the AperturePrism team and its contributors  
 <https://www.aprism.top> · <hello@aprism.top>
 
 > **Language notice.** This English text is a courtesy translation of the Chinese original for reference only. In case of any discrepancy or conflict in meaning, **the Chinese text prevails** (see Article 8.3).
@@ -1033,7 +1033,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) use the Official Marks as the name, icon, app-store title, domain name, or social media handle of Your product or service;  
  (b) cause others reasonably to believe that Your version is an official version or is officially endorsed;  
  (c) register trademarks, domain names, or accounts identical or confusingly similar to the Official Marks.  
- Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).
+ Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).  
 
 3.4 **Attribution for network services.** If You use the Work or a Derivative Work to provide a publicly accessible network service (website, API, SaaS, bot, etc.), whether or not for a fee, You must display, clearly and visibly, on the service's home page, footer, or "About"/"Credits" page: "This project is based on a project by AperturePrism (光圈棱镜): <https://www.aprism.top>", together with a link to this License.
 
@@ -1100,11 +1100,11 @@ For commercial licensing, waivers of specific terms, and brand licensing, contac
 
 ## Part Four · APL-1.0-N Non-Commercial Edition
 
-**光圈棱镜许可证（非商业版）**
-Version 1.0 · Codename `APL-1.0-N`
+**光圈棱镜许可证（非商业版）**  
+Version 1.0 · Codename `APL-1.0-N`  
 SPDX identifier: `LicenseRef-AperturePrism-1.0-N`
 
-Copyright (c) 2025-2026 the AperturePrism team and its contributors
+Copyright (c) 2025-2026 the AperturePrism team and its contributors  
 <https://www.aprism.top> · <hello@aprism.top>
 
 > **Language notice.** This English text is a courtesy translation of the Chinese original for reference only. In case of any discrepancy or conflict in meaning, **the Chinese text prevails** (see Article 8.3).
@@ -1182,7 +1182,7 @@ Subject to Articles 3 and 4, the Copyright Holder grants You a **worldwide, perp
  (a) use the Official Marks as the name, icon, or mark of Your project, work, account, or service;  
  (b) cause others reasonably to believe that Your version is an official version or is officially endorsed;  
  (c) register trademarks, domain names, or accounts identical or confusingly similar to the Official Marks.  
- Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).
+ Except with the prior written permission of the Copyright Holder (<hello@aprism.top>).  
 
 3.4 **Attribution for network services.** If You build a publicly accessible demonstration from the Work (such as a public demo or online evaluation environment), You must display prominently on that page: "This project is based on a project by AperturePrism (光圈棱镜): <https://www.aprism.top>", together with a link to this License; the demonstration may not carry any fee, donation link, or advertising.
 

@@ -1,10 +1,10 @@
 # 光圈棱镜许可证（宽松版）
 
-**AperturePrism License — Permissive Edition**
-版本 1.0 · 代号 `APL-1.0-P`
+**AperturePrism License — Permissive Edition**  
+版本 1.0 · 代号 `APL-1.0-P`  
 SPDX 标识：`LicenseRef-AperturePrism-1.0-P`
 
-版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者
+版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者  
 <https://www.aprism.top> · <hello@aprism.top>
 
 ---
@@ -72,10 +72,10 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-P`
  (a) 将官方标识用作您产品或服务的名称、图标、应用商店标题、域名或社交媒体账号；  
  (b) 使他人合理误认为您的版本是官方版本或获得官方认可；  
  (c) 注册与官方标识相同或近似的商标、域名、账号。  
- 经版权持有人书面许可（<hello@aprism.top>）的除外。
+ 经版权持有人书面许可（<hello@aprism.top>）的除外。  
 
 3.4 **网络服务标注来源。** 若您以本作品或其衍生作品对外提供可公开访问的网络服务（网站、API、SaaS、机器人等），须在该服务的首页、页脚或「关于/致谢」页面，以清晰可见的方式标注：
- 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。
+ 「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接。  
 
 3.5 **随附许可证。** 分发时须向接收者提供本许可证全文，并使其知悉本许可证条款。衍生作品可以整体采用其他许可证（包括更严格的商业许可证），但该整体许可证不得适用于本作品未修改的部分，亦不得削减接收者对未修改部分依本许可证已取得的权利，且衍生作品须继续满足第 3.1–3.4 条。
 

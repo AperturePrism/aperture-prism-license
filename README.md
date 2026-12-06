@@ -1,15 +1,15 @@
 # 光圈棱镜许可证 · AperturePrism License（APL 1.0）
 
-> **光圈决定进光量，棱镜决定折射线。**
-> 光圈越开，愿意让渡的自由越多；棱镜的折射角度，决定了衍生作品必须沿着哪条光路走。
+> **光圈决定进光量，棱镜决定折射线。**  
+> 光圈越开，愿意让渡的自由越多；棱镜的折射角度，决定了衍生作品必须沿着哪条光路走。  
 > 这套许可证就是光圈棱镜留给每一个取用我们代码的人的一份「光路说明书」。
 
-本目录收录 **光圈棱镜许可证（AperturePrism License，简称 APL）1.0** 家族的四个版本，
-每版均有**中文正本 + 英文对照**两份，四版**共用同一套专属条款、免责与争议解决机制**，
+本目录收录 **光圈棱镜许可证（AperturePrism License，简称 APL）1.0** 家族的四个版本，  
+每版均有**中文正本 + 英文对照**两份，四版**共用同一套专属条款、免责与争议解决机制**，  
 仅在「授权强度」上分级，供不同项目按需挑选。
 
-版权持有人：**光圈棱镜 AperturePrism 团队及其贡献者**
-官网：<https://www.aprism.top> · 邮箱：<hello@aprism.top>
+版权持有人：**光圈棱镜 AperturePrism 团队及其贡献者**  
+官网：<https://www.aprism.top> · 邮箱：<hello@aprism.top>  
 代码托管：<https://gitea.binbim.top/AperturePrism> · <https://github.com/AperturePrism> · <https://cnb.cool/Apertureprism>
 
 ---
@@ -27,10 +27,10 @@
 
 ## 二、中英合订版
 
-`APL-1.0-Bilingual-Consolidated.md` 是**四版全收录的中英合订本**：第一部分为中文正本四版，
+`APL-1.0-Bilingual-Consolidated.md` 是**四版全收录的中英合订本**：第一部分为中文正本四版，  
 第二部分接续英文对照四版，两部分的条目编号、章节顺序、条款结构完全一一对应，可直接并排比对。
 
-适合这些场合：作为团队许可证的**唯一存档**、随交付物一并附上、在仓库中只放一份文件即可覆盖双语读者。
+适合这些场合：作为团队许可证的**唯一存档**、随交付物一并附上、在仓库中只放一份文件即可覆盖双语读者。  
 若只需要单一版本，用分册文件更轻。
 
 ## 三、语言效力
@@ -64,7 +64,7 @@
 1. 把选定的一份中文正本复制到仓库根目录，重命名为 `LICENSE`（或 `LICENSE.md`）；
    同时把对应英文对照复制为 `LICENSE.en`（或 `LICENSE.en.md`）。
 2. `package.json` 中写：`"license": "SEE LICENSE IN LICENSE"`。
-   npm 生态可用的 SPDX 表达式（自定义许可证）：
+   npm 生态可用的 SPDX 表达式（自定义许可证）：  
    `LicenseRef-AperturePrism-1.0-P` / `-W` / `-S` / `-N`。
 3. 在 `README.md` 顶部加一行：
 

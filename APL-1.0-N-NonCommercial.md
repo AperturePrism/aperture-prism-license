@@ -1,10 +1,10 @@
 # 光圈棱镜许可证（非商业版）
 
-**AperturePrism License — Non-Commercial Edition**
-版本 1.0 · 代号 `APL-1.0-N`
+**AperturePrism License — Non-Commercial Edition**  
+版本 1.0 · 代号 `APL-1.0-N`  
 SPDX 标识：`LicenseRef-AperturePrism-1.0-N`
 
-版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者
+版权所有 (c) 2025-2026 光圈棱镜 AperturePrism 团队及其贡献者  
 <https://www.aprism.top> · <hello@aprism.top>
 
 ---
@@ -80,7 +80,7 @@ SPDX 标识：`LicenseRef-AperturePrism-1.0-N`
  (a) 将官方标识用作您的项目、作品、账号或服务的名称、图标、标识；  
  (b) 使他人合理误认为您的版本是官方版本或获得官方认可；  
  (c) 注册与官方标识相同或近似的商标、域名、账号。  
- 经版权持有人书面许可（<hello@aprism.top>）的除外。
+ 经版权持有人书面许可（<hello@aprism.top>）的除外。  
 
 3.4 **网络服务标注来源。** 若您以本作品搭建服务于公众的网络演示（如公开 Demo、在线评测环境），须在该页面显著标注「本项目基于 AperturePrism（光圈棱镜）项目：<https://www.aprism.top>」并附本许可证链接；该演示不得附带任何收费、捐赠入口或广告。
 
